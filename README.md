@@ -77,7 +77,6 @@ I'm working on improving my development skills through practical projects.
 
 🤝 Connect With Me
 
-- GitHub: "@Dharanidharan-" (https://github.com/dharanidharan8743-pixel)2404
 - LinkedIn: https://www.linkedin.com/in/dharani-dharan-r-033b25297
 - Email: dharanidharan8743@gmail.com
 
